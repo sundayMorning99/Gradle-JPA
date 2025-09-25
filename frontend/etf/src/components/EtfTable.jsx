@@ -1,18 +1,7 @@
 import { useStore } from '../stores/useStore';
 
 const EtfTable = () => {
-  const {
-    etfs,
-    etfLoading,
-    etfSearchTerm,
-    etfSortBy,
-    setEtfSearchTerm,
-    setEtfSortBy,
-    editEtf,
-    deleteEtf,
-    canEditEtf,
-    addEtf
-  } = useStore();
+  const { etfs, etfLoading, etfSearchTerm, etfSortBy, setEtfSearchTerm, setEtfSortBy, editEtf, deleteEtf, canEditEtf, addEtf } = useStore();
 
   if (etfLoading) {
     return <div className="text-center">Loading...</div>;

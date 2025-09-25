@@ -611,7 +611,6 @@ export const useStore = create((set, get) => ({
     passwordSuccess: ''
   }),
 
-  // Utility functions
   canEditEtf: (etf) => {
     const { user } = get();
     return user.role === 'ADMIN' || etf.userId === user.id;

@@ -1,15 +1,7 @@
 import { useStore } from '../stores/useStore';
 
 const UserModal = () => {
-  const {
-    showUserModal,
-    setShowUserModal,
-    editingUser,
-    userFormData,
-    setUserFormData,
-    submitUser,
-    userError
-  } = useStore();
+  const { showUserModal, setShowUserModal, editingUser, userFormData, setUserFormData, submitUser, userError } = useStore();
 
   if (!showUserModal) return null;
 

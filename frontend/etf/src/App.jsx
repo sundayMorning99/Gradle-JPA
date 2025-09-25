@@ -9,6 +9,7 @@ import PortfolioDetail from './components/PortfolioDetail';
 import UserProfile from './components/UserProfile';
 import UserManagement from './components/UserManagement';
 import NotFound from './components/NotFound';
+import './App.css';
 
 function App() {
   const { user, isAuthenticated, authLoading, checkAuth, logout } = useStore();

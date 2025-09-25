@@ -2,18 +2,8 @@ import { Link } from 'react-router-dom';
 import { useStore } from '../stores/useStore';
 
 const PortfolioGrid = () => {
-  const {
-    portfolios,
-    portfolioLoading,
-    portfolioSearchTerm,
-    portfolioSortBy,
-    setPortfolioSearchTerm,
-    setPortfolioSortBy,
-    editPortfolio,
-    deletePortfolio,
-    canEditPortfolio,
-    addPortfolio
-  } = useStore();
+  const { portfolios, portfolioLoading, portfolioSearchTerm, portfolioSortBy, setPortfolioSearchTerm, setPortfolioSortBy,
+    editPortfolio, deletePortfolio, canEditPortfolio, addPortfolio } = useStore();
 
   if (portfolioLoading) {
     return <div className="text-center">Loading...</div>;

@@ -1,18 +1,7 @@
 import { useStore } from '../stores/useStore';
 
 const UserProfile = () => {
-  const {
-    user,
-    showPasswordModal,
-    passwordData,
-    passwordLoading,
-    passwordError,
-    passwordSuccess,
-    setShowPasswordModal,
-    setPasswordData,
-    changePassword,
-    resetPasswordForm
-  } = useStore();
+  const { user, showPasswordModal, passwordData, passwordLoading, passwordError, passwordSuccess, setShowPasswordModal, setPasswordData, changePassword, resetPasswordForm } = useStore();
 
   return (
     <div className="row justify-content-center">

@@ -1,14 +1,7 @@
 import { useStore } from '../stores/useStore';
 
 const PortfolioModal = () => {
-  const {
-    showPortfolioModal,
-    setShowPortfolioModal,
-    editingPortfolio,
-    portfolioFormData,
-    setPortfolioFormData,
-    submitPortfolio
-  } = useStore();
+  const { showPortfolioModal, setShowPortfolioModal, editingPortfolio, portfolioFormData, setPortfolioFormData, submitPortfolio } = useStore();
 
   if (!showPortfolioModal) return null;
 

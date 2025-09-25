@@ -1,14 +1,7 @@
 import { useStore } from '../stores/useStore';
 
 const EtfModal = () => {
-  const {
-    showEtfModal,
-    setShowEtfModal,
-    editingEtf,
-    etfFormData,
-    setEtfFormData,
-    submitEtf
-  } = useStore();
+  const { showEtfModal, setShowEtfModal, editingEtf, etfFormData, setEtfFormData, submitEtf } = useStore();
 
   if (!showEtfModal) return null;
 

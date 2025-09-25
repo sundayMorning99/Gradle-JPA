@@ -4,11 +4,7 @@ import PortfolioGrid from './PortfolioGrid';
 import PortfolioModal from './PortfolioModal';
 
 const PortfolioList = () => {
-  const {
-    portfolioSearchTerm,
-    portfolioSortBy,
-    fetchPortfolios
-  } = useStore();
+  const { portfolioSearchTerm, portfolioSortBy, fetchPortfolios } = useStore();
 
   useEffect(() => {
     fetchPortfolios();

@@ -5,18 +5,8 @@ import { useStore } from '../stores/useStore';
 const PortfolioDetail = () => {
   const { id } = useParams();
   const navigate = useNavigate();
-  const {
-    currentPortfolio,
-    portfolioEtfs,
-    portfolioLoading,
-    showAddEtfModal,
-    setShowAddEtfModal,
-    fetchPortfolioDetail,
-    addEtfToPortfolio,
-    removeEtfFromPortfolio,
-    canManagePortfolio,
-    getAvailableEtfsToAdd
-  } = useStore();
+  const { currentPortfolio, portfolioEtfs, portfolioLoading, showAddEtfModal, setShowAddEtfModal, fetchPortfolioDetail, addEtfToPortfolio, 
+    removeEtfFromPortfolio, canManagePortfolio, getAvailableEtfsToAdd } = useStore();
 
   useEffect(() => {
     fetchPortfolioDetail(id, navigate);

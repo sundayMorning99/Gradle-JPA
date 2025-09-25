@@ -1,15 +1,7 @@
 import { useStore } from '../stores/useStore';
 
 const UserTable = () => {
-  const {
-    users,
-    userLoading,
-    userSearchTerm,
-    setUserSearchTerm,
-    editUser,
-    deleteUser,
-    addUser
-  } = useStore();
+  const { users, userLoading, userSearchTerm, setUserSearchTerm, editUser, deleteUser, addUser } = useStore();
 
   if (userLoading) {
     return <div className="text-center">Loading...</div>;

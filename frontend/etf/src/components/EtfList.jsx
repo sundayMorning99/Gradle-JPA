@@ -4,11 +4,7 @@ import EtfTable from './EtfTable';
 import EtfModal from './EtfModal';
 
 const EtfList = () => {
-  const { 
-    etfSearchTerm, 
-    etfSortBy, 
-    fetchEtfs 
-  } = useStore();
+  const { etfSearchTerm, etfSortBy, fetchEtfs } = useStore();
 
   useEffect(() => {
     fetchEtfs();
